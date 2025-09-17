@@ -29,7 +29,7 @@ const Header = () => {
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      isScrolled ? "bg-background/95 backdrop-blur-md shadow-lg" : "bg-background/80 backdrop-blur-sm"
+      isScrolled ? "bg-gp-dark/95 backdrop-blur-md shadow-lg" : "bg-gp-dark/90 backdrop-blur-sm"
     }`}>
       <nav className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
@@ -37,8 +37,8 @@ const Header = () => {
           <div className="flex items-center space-x-3">
             <img src="/logo.png" alt="GP Climatização" className="h-12 w-auto" />
             <div className="hidden md:block">
-              <h2 className="font-bold text-lg text-primary">GP Climatização</h2>
-              <p className="text-sm text-muted-foreground">Prestadora de Serviços</p>
+              <h2 className="font-bold text-lg text-white">GP Climatização</h2>
+              <p className="text-sm text-gray-300">Prestadora de Serviços</p>
             </div>
           </div>
 
@@ -46,25 +46,25 @@ const Header = () => {
           <div className="hidden md:flex items-center space-x-8">
             <button 
               onClick={() => scrollToSection("inicio")}
-              className="text-foreground hover:text-primary transition-colors"
+              className="text-white hover:text-primary transition-colors"
             >
               Início
             </button>
             <button 
               onClick={() => scrollToSection("sobre")}
-              className="text-foreground hover:text-primary transition-colors"
+              className="text-white hover:text-primary transition-colors"
             >
               Sobre
             </button>
             <button 
               onClick={() => scrollToSection("servicos")}
-              className="text-foreground hover:text-primary transition-colors"
+              className="text-white hover:text-primary transition-colors"
             >
               Serviços
             </button>
             <button 
               onClick={() => scrollToSection("contato")}
-              className="text-foreground hover:text-primary transition-colors"
+              className="text-white hover:text-primary transition-colors"
             >
               Contato
             </button>
@@ -72,7 +72,7 @@ const Header = () => {
 
           {/* Contact Info */}
           <div className="hidden lg:flex items-center space-x-4">
-            <div className="flex items-center space-x-2 text-sm">
+            <div className="flex items-center space-x-2 text-sm text-white">
               <Phone className="h-4 w-4 text-primary" />
               <span>(65) 99808-1674</span>
             </div>
@@ -87,7 +87,7 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2"
+            className="md:hidden p-2 text-white"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle menu"
           >
@@ -97,38 +97,38 @@ const Header = () => {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden mt-4 py-4 border-t border-border">
+          <div className="md:hidden mt-4 py-4 border-t border-gray-600">
             <div className="flex flex-col space-y-4">
               <button 
                 onClick={() => scrollToSection("inicio")}
-                className="text-left text-foreground hover:text-primary transition-colors py-2"
+                className="text-left text-white hover:text-primary transition-colors py-2"
               >
                 Início
               </button>
               <button 
                 onClick={() => scrollToSection("sobre")}
-                className="text-left text-foreground hover:text-primary transition-colors py-2"
+                className="text-left text-white hover:text-primary transition-colors py-2"
               >
                 Sobre
               </button>
               <button 
                 onClick={() => scrollToSection("servicos")}
-                className="text-left text-foreground hover:text-primary transition-colors py-2"
+                className="text-left text-white hover:text-primary transition-colors py-2"
               >
                 Serviços
               </button>
               <button 
                 onClick={() => scrollToSection("contato")}
-                className="text-left text-foreground hover:text-primary transition-colors py-2"
+                className="text-left text-white hover:text-primary transition-colors py-2"
               >
                 Contato
               </button>
-              <div className="pt-4 border-t border-border">
-                <a href="tel:6599808-1674" className="flex items-center space-x-2 text-sm py-2">
+              <div className="pt-4 border-t border-gray-600">
+                <a href="tel:6599808-1674" className="flex items-center space-x-2 text-sm py-2 text-white">
                   <Phone className="h-4 w-4 text-primary" />
                   <span>(65) 99808-1674</span>
                 </a>
-                <a href="mailto:gpclimatizacao25@gmail.com" className="flex items-center space-x-2 text-sm py-2">
+                <a href="mailto:gpclimatizacao25@gmail.com" className="flex items-center space-x-2 text-sm py-2 text-white">
                   <Mail className="h-4 w-4 text-primary" />
                   <span>gpclimatizacao25@gmail.com</span>
                 </a>
