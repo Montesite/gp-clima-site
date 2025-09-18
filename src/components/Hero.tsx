@@ -91,27 +91,14 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Image/Visual */}
-          <div className="relative">
-            <div className="relative z-10 bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-8 backdrop-blur-sm border border-primary/20">
-              <div className="grid grid-cols-2 gap-6">
-                <div className="bg-card rounded-2xl p-6 shadow-lg">
-                  <div className="text-3xl font-bold text-primary mb-2">8+</div>
-                  <div className="text-sm text-muted-foreground">Anos de experiência</div>
-                </div>
-                <div className="bg-card rounded-2xl p-6 shadow-lg">
-                  <div className="text-3xl font-bold text-accent mb-2">100%</div>
-                  <div className="text-sm text-muted-foreground">Clientes satisfeitos</div>
-                </div>
-                <div className="bg-card rounded-2xl p-6 shadow-lg">
-                  <div className="text-3xl font-bold text-primary mb-2">24h</div>
-                  <div className="text-sm text-muted-foreground">Suporte emergencial</div>
-                </div>
-                <div className="bg-card rounded-2xl p-6 shadow-lg">
-                  <div className="text-3xl font-bold text-accent mb-2">1000+</div>
-                  <div className="text-sm text-muted-foreground">Serviços realizados</div>
-                </div>
-              </div>
+          {/* Logo */}
+          <div className="relative flex items-center justify-center">
+            <div className="relative z-10 bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-12 backdrop-blur-sm border border-primary/20">
+              <img 
+                src="/logo.png" 
+                alt="GP Climatização" 
+                className="w-full max-w-md h-auto mx-auto drop-shadow-lg"
+              />
             </div>
             
             {/* Decorative elements */}
