@@ -91,19 +91,19 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Logo */}
+          {/* Logo da empresa */}
           <div className="relative flex items-center justify-center">
-            <div className="relative z-10 bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-12 backdrop-blur-sm border border-primary/20">
+            <div className="relative z-10 bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-16 backdrop-blur-sm border border-primary/20 shadow-2xl">
               <img 
                 src="/logo.png" 
-                alt="GP Climatização" 
-                className="w-full max-w-md h-auto mx-auto drop-shadow-lg"
+                alt="GP Climatização Logo" 
+                className="w-full max-w-sm h-auto mx-auto drop-shadow-2xl"
               />
             </div>
             
-            {/* Decorative elements */}
-            <div className="absolute -top-4 -left-4 w-24 h-24 bg-primary/20 rounded-full blur-xl"></div>
-            <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-accent/20 rounded-full blur-xl"></div>
+            {/* Elementos decorativos */}
+            <div className="absolute -top-6 -left-6 w-32 h-32 bg-primary/20 rounded-full blur-xl animate-pulse"></div>
+            <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-accent/20 rounded-full blur-xl animate-pulse"></div>
           </div>
         </div>
       </div>
