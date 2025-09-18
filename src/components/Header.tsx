@@ -35,7 +35,7 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-3">
-            <img src="/logo.png" alt="GP Climatização" className="h-16 w-auto" />
+            <img src="/logo.png" alt="GP Climatização" className="h-20 w-auto" />
             <div className="hidden md:block">
               <h2 className="font-bold text-lg text-white">GP Climatização</h2>
               <p className="text-sm text-gray-300">Prestadora de Serviços</p>
