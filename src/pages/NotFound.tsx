@@ -27,7 +27,7 @@ const NotFound = () => {
               Ir para o início
             </a>
           </Button>
-          <Button variant="outline" size="lg" onClick={() => window.history.back()}>
+          <Button variant="outline" size="lg" onClick={() => window.history.back()} className="border-2 border-primary text-primary bg-background font-medium hover:bg-primary hover:text-white transition-all">
             <ArrowLeft className="h-4 w-4 mr-2" />
             Voltar
           </Button>

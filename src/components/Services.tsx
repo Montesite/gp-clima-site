@@ -124,7 +124,7 @@ const Services = () => {
               size="lg"
               variant="outline"
               asChild
-              className="border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4"
+              className="border-2 border-white text-white bg-transparent font-medium hover:bg-white hover:text-primary transition-all text-lg px-8 py-4"
             >
               <a href="https://wa.me/5565998081674" target="_blank" rel="noopener noreferrer">
                 WhatsApp
