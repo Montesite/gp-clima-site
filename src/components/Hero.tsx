@@ -55,10 +55,10 @@ const Hero = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" onClick={() => scrollToSection("servicos")} className="bg-gradient-to-r from-primary to-accent hover:shadow-lg transition-all text-lg px-8 py-4">
+              <Button size="lg" onClick={() => scrollToSection("servicos")} className="bg-gradient-to-r from-primary to-accent text-white font-medium hover:shadow-lg transition-all text-lg px-8 py-4">
                 Nossos serviços
               </Button>
-              <Button size="lg" variant="outline" onClick={() => scrollToSection("contato")} className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all text-lg px-8 py-4">
+              <Button size="lg" variant="outline" onClick={() => scrollToSection("contato")} className="border-2 border-primary text-primary bg-background font-medium hover:bg-primary hover:text-white transition-all text-lg px-8 py-4">
                 <Phone className="h-5 w-5 mr-2" />
                 Fale conosco
               </Button>
