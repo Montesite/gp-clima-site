@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { Phone, Star, CheckCircle } from "lucide-react";
-
 const Hero = () => {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -13,9 +12,7 @@ const Hero = () => {
       });
     }
   };
-
-  return (
-    <section id="inicio" className="min-h-screen flex items-center pt-20 bg-gradient-to-br from-background via-gp-light to-background">
+  return <section id="inicio" className="min-h-screen flex items-center pt-20 bg-gradient-to-br from-background via-gp-light to-background">
       <div className="container mx-auto px-4 py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
@@ -58,19 +55,10 @@ const Hero = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button 
-                size="lg" 
-                onClick={() => scrollToSection("servicos")}
-                className="bg-gradient-to-r from-primary to-accent hover:shadow-lg transition-all text-lg px-8 py-4"
-              >
+              <Button size="lg" onClick={() => scrollToSection("servicos")} className="bg-gradient-to-r from-primary to-accent hover:shadow-lg transition-all text-lg px-8 py-4">
                 Nossos serviços
               </Button>
-              <Button 
-                size="lg" 
-                variant="outline"
-                onClick={() => scrollToSection("contato")}
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all text-lg px-8 py-4"
-              >
+              <Button size="lg" variant="outline" onClick={() => scrollToSection("contato")} className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all text-lg px-8 py-4">
                 <Phone className="h-5 w-5 mr-2" />
                 Fale conosco
               </Button>
@@ -93,12 +81,8 @@ const Hero = () => {
 
           {/* Logo da empresa */}
           <div className="relative flex items-center justify-center">
-            <div className="relative z-10 bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-16 backdrop-blur-sm border border-primary/20 shadow-2xl">
-              <img 
-                src="/logo.png" 
-                alt="GP Climatização Logo" 
-                className="w-full max-w-sm h-auto mx-auto drop-shadow-2xl"
-              />
+            <div className="relative z-10 bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-16 backdrop-blur-sm border border-primary/20 shadow-2xl bg-black/[0.67]">
+              <img src="/logo.png" alt="GP Climatização Logo" className="w-full max-w-sm h-auto mx-auto drop-shadow-2xl" />
             </div>
             
             {/* Elementos decorativos */}
@@ -107,8 +91,6 @@ const Hero = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Hero;
