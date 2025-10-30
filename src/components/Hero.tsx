@@ -16,8 +16,8 @@ const Hero = () => {
   return <section id="inicio" className="relative min-h-screen flex items-center pt-20 bg-gradient-to-br from-background via-gp-light to-background">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <img src={heroBg} alt="" className="w-full h-full object-cover opacity-20" />
-        <div className="absolute inset-0 bg-gradient-to-br from-background/90 via-gp-light/80 to-background/90"></div>
+        <img src={heroBg} alt="" className="w-full h-full object-cover opacity-30" />
+        <div className="absolute inset-0 bg-gradient-to-br from-background/70 via-gp-light/50 to-background/70"></div>
       </div>
       <div className="container mx-auto px-4 py-20 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
