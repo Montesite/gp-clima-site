@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Phone, Star, CheckCircle } from "lucide-react";
+import heroBg from "@/assets/hero-climatizacao-bg.jpg";
 const Hero = () => {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -12,8 +13,13 @@ const Hero = () => {
       });
     }
   };
-  return <section id="inicio" className="min-h-screen flex items-center pt-20 bg-gradient-to-br from-background via-gp-light to-background">
-      <div className="container mx-auto px-4 py-20">
+  return <section id="inicio" className="relative min-h-screen flex items-center pt-20 bg-gradient-to-br from-background via-gp-light to-background">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img src={heroBg} alt="" className="w-full h-full object-cover opacity-20" />
+        <div className="absolute inset-0 bg-gradient-to-br from-background/90 via-gp-light/80 to-background/90"></div>
+      </div>
+      <div className="container mx-auto px-4 py-20 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div className="space-y-8">
