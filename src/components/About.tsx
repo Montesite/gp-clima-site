@@ -1,5 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Award, Users, Target, Shield } from "lucide-react";
+import aboutEquipment from "@/assets/about-equipment.jpg";
 
 const About = () => {
   return (
@@ -65,8 +66,15 @@ const About = () => {
           </Card>
         </div>
 
-        <div className="bg-card rounded-3xl p-8 md:p-12 shadow-lg">
+        <div className="bg-card rounded-3xl p-8 md:p-12 shadow-lg overflow-hidden">
           <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div className="relative">
+              <img 
+                src={aboutEquipment} 
+                alt="Equipamentos de climatização profissionais" 
+                className="rounded-2xl w-full h-auto object-cover shadow-lg"
+              />
+            </div>
             <div>
               <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
                 Nossa missão
@@ -87,29 +95,6 @@ const About = () => {
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-primary rounded-full mt-2 shrink-0"></div>
                   <p className="text-muted-foreground">Compromisso com a qualidade e prazo</p>
-                </div>
-              </div>
-            </div>
-            
-            <div className="relative">
-              <div className="bg-gradient-to-br from-primary/20 to-accent/20 rounded-2xl p-8">
-                <div className="grid grid-cols-2 gap-4 text-center">
-                  <div className="bg-background/50 backdrop-blur-sm rounded-xl p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">8</div>
-                    <div className="text-xs text-muted-foreground">Anos</div>
-                  </div>
-                  <div className="bg-background/50 backdrop-blur-sm rounded-xl p-4">
-                    <div className="text-2xl font-bold text-accent mb-1">100%</div>
-                    <div className="text-xs text-muted-foreground">Qualidade</div>
-                  </div>
-                  <div className="bg-background/50 backdrop-blur-sm rounded-xl p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">24h</div>
-                    <div className="text-xs text-muted-foreground">Suporte</div>
-                  </div>
-                  <div className="bg-background/50 backdrop-blur-sm rounded-xl p-4">
-                    <div className="text-2xl font-bold text-accent mb-1">1000+</div>
-                    <div className="text-xs text-muted-foreground">Clientes</div>
-                  </div>
                 </div>
               </div>
             </div>

@@ -9,6 +9,9 @@ import {
   Zap,
   ArrowRight
 } from "lucide-react";
+import serviceInstallation from "@/assets/service-installation.jpg";
+import serviceSales from "@/assets/service-sales.jpg";
+import serviceMaintenance from "@/assets/service-maintenance.jpg";
 
 const Services = () => {
   const services = [
@@ -99,6 +102,28 @@ const Services = () => {
               </CardContent>
             </Card>
           ))}
+        </div>
+
+        {/* Service Images Gallery */}
+        <div className="grid md:grid-cols-3 gap-6 mb-12">
+          <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+            <img src={serviceInstallation} alt="Ferramentas de instalação de climatização" className="w-full h-64 object-cover" />
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+              <p className="text-white font-semibold">Instalação profissional</p>
+            </div>
+          </div>
+          <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+            <img src={serviceSales} alt="Equipamentos de ar condicionado à venda" className="w-full h-64 object-cover" />
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+              <p className="text-white font-semibold">Equipamentos de qualidade</p>
+            </div>
+          </div>
+          <div className="relative rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+            <img src={serviceMaintenance} alt="Ferramentas de manutenção" className="w-full h-64 object-cover" />
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4">
+              <p className="text-white font-semibold">Manutenção especializada</p>
+            </div>
+          </div>
         </div>
 
         {/* CTA Section */}

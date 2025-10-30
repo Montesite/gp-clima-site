@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import contactOffice from "@/assets/contact-office.jpg";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -53,8 +54,14 @@ Mensagem: ${formData.message}`;
   };
 
   return (
-    <section id="contato" className="py-20 bg-gp-light">
-      <div className="container mx-auto px-4">
+    <section id="contato" className="relative py-20 bg-gp-light overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img src={contactOffice} alt="" className="w-full h-full object-cover opacity-10" />
+        <div className="absolute inset-0 bg-gradient-to-b from-gp-light/95 via-gp-light/90 to-gp-light/95"></div>
+      </div>
+      
+      <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
             Entre em contato
